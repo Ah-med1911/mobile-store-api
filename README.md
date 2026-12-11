@@ -73,4 +73,3 @@ uploads/store/     uploaded store logos (folder kept by .gitkeep, contents ignor
 
 - `uploads/store` must exist, because Multer writes uploaded logos there. The folder is kept in git with a `.gitkeep`; the image files are ignored.
 - Uploaded logos are saved as `/api/images/store/<file>`, but no static route serves `/api/images` yet.
-- Two rough edges in the current code: the order controller imports the model as `order` but uses `Order`, so both order routes fail at runtime, and `GET /api/user/data` reads `req.params.id` although that route has no `:id` parameter.

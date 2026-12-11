@@ -3,7 +3,7 @@ const User = require("../models/user.model")
 
 const userCtl= {
     getUserData:asyncHandler(async(req,res)=>{
-        let data = await User.findById(req.params.id).populate("store")
+        let data = await User.findById(req.user._id).populate("store")
         res.send(data)
     }),
     getAllUsers : asyncHandler(async(req,res)=>{
