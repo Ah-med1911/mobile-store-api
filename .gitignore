@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# secrets
+.env
+.env.*
+
+# runtime uploads (user-generated files)
+uploads/*
+!uploads/.gitkeep
+
+# logs & OS junk
+npm-debug.log*
+logs/
+*.log
+.DS_Store
